@@ -1,0 +1,48 @@
+# R
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# renv
+renv/library/
+renv/local/
+renv/cellar/
+renv/lock/
+renv/python/
+renv/staging/
+
+# Data files (synthetic data should be regenerated)
+data/synthetic-*.csv
+data/*.csv
+
+# Model artifacts
+ml/*.rds
+ml/*.RData
+ml/*.png
+ml/*.pdf
+
+# Quarto
+.quarto/
+*_files/
+*.html
+*.pdf
+
+# Shiny
+rsconnect/
+*.sqlite
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

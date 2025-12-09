@@ -1,0 +1,72 @@
+meta:
+  name:
+    short: Sentinel Risk
+    full: Sentinel Risk Partners
+  link:
+    home: https://www.sentinelrisk.example.com
+
+color:
+  palette:
+    white: "#FFFFFF"
+    black: "#1A1A1A"
+    navy: "#1E3A5F"
+    steel-blue: "#4A90A4"
+    slate: "#5D6D7E"
+    silver: "#AEB6BF"
+    gold: "#D4AF37"
+    teal: "#16A085"
+    red: "#C0392B"
+    green: "#27AE60"
+
+  foreground: "#1A1A1A"
+  background: "#FFFFFF"
+  primary: "#1E3A5F"
+  secondary: "#4A90A4"
+  tertiary: "#AEB6BF"
+  success: "#27AE60"
+  info: "#16A085"
+  warning: "#D4AF37"
+  danger: "#C0392B"
+  light: "#F8F9FA"
+  dark: "#1A1A1A"
+
+typography:
+  fonts:
+    - family: Inter
+      source: google
+      weight: [300, 400, 500, 600, 700]
+      style: [normal]
+    - family: Roboto Slab
+      source: google
+      weight: [400, 600, 700]
+      style: [normal]
+    - family: Fira Code
+      source: google
+      weight: [400, 500]
+      style: [normal]
+
+  base:
+    family: Inter
+    weight: 400
+    size: 16px
+    line-height: 1.6
+
+  headings:
+    family: Roboto Slab
+    weight: 600
+    line-height: 1.3
+    color: "#1E3A5F"
+
+  monospace:
+    family: Fira Code
+    weight: 400
+    size: 0.9em
+
+  monospace-inline:
+    color: "#5D6D7E"
+    background-color: "#F8F9FA"
+
+  link:
+    weight: 500
+    color: "#4A90A4"
+    decoration: none
